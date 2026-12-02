@@ -12,41 +12,53 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Virna =====
-[1]Virna       |22:14:25 | 01-12-2026| login OK @rvirnaa | score=3830 rank=2046
-[1]Virna       |22:14:25 | 01-12-2026| serverTime=2026-12-01T22:14:24.000Z local=2026-12-01T22:14:25.335Z
+[1]Virna       |18:53:09 | 02-12-2026| login OK @rvirnaa | score=3880 rank=1779
+[1]Virna       |18:53:09 | 02-12-2026| serverTime=2026-12-02T18:53:09.000Z local=2026-12-02T18:53:09.825Z
 --> [1]Virna menjalankan: Claim Daily
-[1]Virna       |22:14:26 | 01-12-2026| daily: OK +10 poin score=3840
---> [1]Virna menjalankan: Auto All Tasks (4 pending)
-[1]Virna       |22:14:27 | 01-12-2026| [1/4] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/rvirnaa/status/2127888810790025432
-[1]Virna       |22:14:27 | 01-12-2026| delay 10s...
-[1]Virna       |22:14:39 | 01-12-2026| [2/4] 826c8d44 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/rvirnaa/status/2127888849560691172
-[1]Virna       |22:14:39 | 01-12-2026| delay 10s...
-[1]Virna       |22:14:51 | 01-12-2026| [3/4] 72965619 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/rvirnaa/status/2127888575815220161
-[1]Virna       |22:14:51 | 01-12-2026| delay 10s...
-[1]Virna       |22:15:02 | 01-12-2026| [4/4] 8d0673cc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/rvirnaa/status/2127888939231699515
-[1]Virna       |22:15:02 | 01-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Virna       |22:15:03 | 01-12-2026| [1/1] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127700602088309 | proof=https://x.com/rvirnaa/status/2127888957182057030
+[1]Virna       |18:53:11 | 02-12-2026| daily: OK +10 poin score=3890
+--> [1]Virna menjalankan: Auto All Tasks (10 pending)
+[1]Virna       |18:53:12 | 02-12-2026| [1/10] 4826a2ce (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/rvirnaa/status/2128200251033945876
+[1]Virna       |18:53:12 | 02-12-2026| delay 10s...
+[1]Virna       |18:53:24 | 02-12-2026| [2/10] 19e0cd6e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/rvirnaa/status/2128200588120182232
+[1]Virna       |18:53:24 | 02-12-2026| delay 10s...
+[1]Virna       |18:53:35 | 02-12-2026| [3/10] d0bee7be (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/rvirnaa/status/2128200342996885350
+[1]Virna       |18:53:35 | 02-12-2026| delay 10s...
+[1]Virna       |18:53:47 | 02-12-2026| [4/10] 4dbb399e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/rvirnaa/status/2128200668091774649
+[1]Virna       |18:53:47 | 02-12-2026| delay 10s...
+[1]Virna       |18:53:59 | 02-12-2026| [5/10] 29889954 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/rvirnaa/status/2128200753606170824
+[1]Virna       |18:53:59 | 02-12-2026| delay 10s...
+[1]Virna       |18:54:10 | 02-12-2026| [6/10] ff371c30 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/rvirnaa/status/2128200745324719001
+[1]Virna       |18:54:10 | 02-12-2026| delay 10s...
+[1]Virna       |18:54:22 | 02-12-2026| [7/10] a885951c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/rvirnaa/status/2128200777116315735
+[1]Virna       |18:54:22 | 02-12-2026| delay 10s...
+[1]Virna       |18:54:33 | 02-12-2026| [8/10] 00f2659d (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/rvirnaa/status/2128200821093213663
+[1]Virna       |18:54:33 | 02-12-2026| delay 10s...
+[1]Virna       |18:54:45 | 02-12-2026| [9/10] dffe85e8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/rvirnaa/status/2128200890613429507
+[1]Virna       |18:54:45 | 02-12-2026| delay 10s...
+[1]Virna       |18:54:56 | 02-12-2026| [10/10] 38886cc5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/rvirnaa/status/2128200720886506338
+[1]Virna       |18:54:56 | 02-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Virna       |18:54:57 | 02-12-2026| [1/1] 4826a2ce (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128198907155145 | proof=https://x.com/rvirnaa/status/2128200945142504983
 --> [1]Virna menjalankan: Watch Anime
-[1]Virna       |22:15:04 | 01-12-2026| watch: semua video sudah completed
+[1]Virna       |18:54:58 | 02-12-2026| watch: semua video sudah completed
 --> [1]Virna menjalankan: Read Article
-[1]Virna       |22:15:05 | 01-12-2026| news: 35/35 artikel selesai dibaca
-[1]Virna       |22:15:05 | 01-12-2026| mint eligibility: {"userId":"1723315854409138176","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@rvirnaa","status":"submitted","revision":"a7723ff4-8f28-4ab6-b0d1-b702e72f53c7",
-[1]Virna       |22:15:05 | 01-12-2026| news: semua artikel sudah dibaca
+[1]Virna       |18:54:58 | 02-12-2026| news: 35/35 artikel selesai dibaca
+[1]Virna       |18:54:59 | 02-12-2026| mint eligibility: {"userId":"1723315854409138176","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@rvirnaa","status":"submitted","revision":"a7723ff4-8f28-4ab6-b0d1-b702e72f53c7",
+[1]Virna       |18:54:59 | 02-12-2026| news: semua artikel sudah dibaca
 --> [1]Virna menjalankan: Quiz Anime
 --> [1]Virna menjalankan: Music Missions (realtime, bisa lama!)
-[1]Virna       |22:15:07 | 01-12-2026| music: kedua misi sudah tercapai, stop
-[1]Virna       |22:15:07 | 01-12-2026| mission music-listens-10: sudah diklaim
-[1]Virna       |22:15:07 | 01-12-2026| mission music-minutes-30: sudah diklaim
-[1]Virna       |22:15:07 | 01-12-2026| mission anime-completed-3: sudah diklaim
+[1]Virna       |18:55:00 | 02-12-2026| music: kedua misi sudah tercapai, stop
+[1]Virna       |18:55:01 | 02-12-2026| mission music-listens-10: sudah diklaim
+[1]Virna       |18:55:01 | 02-12-2026| mission music-minutes-30: sudah diklaim
+[1]Virna       |18:55:01 | 02-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Virna menjalankan: Claim Missions
-[1]Virna       |22:15:07 | 01-12-2026| mission music-listens-10: sudah diklaim
-[1]Virna       |22:15:07 | 01-12-2026| mission music-minutes-30: sudah diklaim
-[1]Virna       |22:15:07 | 01-12-2026| mission anime-completed-3: sudah diklaim
+[1]Virna       |18:55:01 | 02-12-2026| mission music-listens-10: sudah diklaim
+[1]Virna       |18:55:01 | 02-12-2026| mission music-minutes-30: sudah diklaim
+[1]Virna       |18:55:01 | 02-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Virna menjalankan: Check Eligibility
 
 --- eligibility [1]Virna ---
-  @rvirnaa | score=3830 rank=2046
-  tasks    [################----] 18/22
+  @rvirnaa | score=3880 rank=1779
+  tasks    [##########----------] 11/21
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -57,17 +69,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Virna menjalankan: Read Manga
-[1]Virna       |22:15:09 | 01-12-2026| manga: 0/13 chapter belum completed
+[1]Virna       |18:55:04 | 02-12-2026| manga: 0/13 chapter belum completed
 --> [1]Virna menjalankan: Get Gift
-[1]Virna       |22:15:11 | 01-12-2026| gift: 3/12 belum diterima
-[1]Virna       |22:15:12 | 01-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Virna       |22:15:14 | 01-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Virna       |22:15:17 | 01-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Virna       |18:55:05 | 02-12-2026| gift: 3/12 belum diterima
+[1]Virna       |18:55:06 | 02-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Virna       |18:55:09 | 02-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Virna       |18:55:11 | 02-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Virna menjalankan: Setup Profile
-[1]Virna       |22:15:19 | 01-12-2026| profile: bio="https://x.com/rvirnaa" fav=kagura rewardAt=1791688921
-[1]Virna       |22:15:19 | 01-12-2026| profile: bonus sudah diklaim, skip
+[1]Virna       |18:55:14 | 02-12-2026| profile: bio="https://x.com/rvirnaa" fav=kagura rewardAt=1791688921
+[1]Virna       |18:55:14 | 02-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Virna menjalankan: Bind Wallet
-[1]Virna       |22:15:20 | 01-12-2026| wallet: sudah terikat 3XTC7oum1R... (solana)
+[1]Virna       |18:55:14 | 02-12-2026| wallet: sudah terikat 3XTC7oum1R... (solana)
 
 == RINGKASAN ==
-- Virna: daily=claimed | tasks OK 5/5 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Virna: daily=claimed | tasks OK 11/11 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
